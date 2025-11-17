@@ -1,0 +1,11 @@
+TextureRect
+StaticBody2D
+Button
+Label      - Matches the "text" keyword.
+CanvasLayer
+CollisionShape2D
+Camera2D
+AnimatedSprite2D
+Sprite2D
+CharacterBody2D
+Control
